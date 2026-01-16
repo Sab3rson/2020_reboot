@@ -1,6 +1,7 @@
 package org.wildstang.sample.robot;
 
 import org.wildstang.framework.core.Subsystems;
+import org.wildstang.sample.subsystems.TankDrive;
 import org.wildstang.sample.subsystems.Turret;
 
 /**
@@ -10,7 +11,8 @@ import org.wildstang.sample.subsystems.Turret;
 public enum WsSubsystems implements Subsystems {
 
     // enumerate subsystems
-    TURRET("Turret", Turret.class)
+    TURRET("Turret", Turret.class),
+    TANKDRIVE("Tank Drive", TankDrive.class)
     ;
 
     /**

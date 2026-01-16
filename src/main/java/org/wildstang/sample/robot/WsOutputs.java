@@ -27,6 +27,10 @@ public enum WsOutputs implements Outputs {
     TURRET_HOOD("Turret Hood", new WsSparkConfig(CANConstants.TURRET_HOOD, WsMotorControllers.SPARK_MAX_BRUSHED)),
     TURRET_KICKER("Turret Kicker", new WsSparkConfig(CANConstants.TURRET_KICKER, WsMotorControllers.SPARK_MAX_BRUSHED)),
     TURRET_ANGLE("Turret Angle", new WsSparkConfig(CANConstants.TURRET_ANGLE, WsMotorControllers.SPARK_MAX_BRUSHED)),
+    LEFT_FRONT_DRIVE("Left Front Drive Motor", new WsSparkConfig(CANConstants.DRIVE_LEFT_FRONT, WsMotorControllers.SPARK_MAX_BRUSHED)),
+    LEFT_REAR_DRIVE("Left Rear Drive Motor", new WsSparkConfig(CANConstants.DRIVE_LEFT_REAR, WsMotorControllers.SPARK_MAX_BRUSHED)),
+    RIGHT_FRONT_DRIVE("Right Front Drive Motor", new WsSparkConfig(CANConstants.DRIVE_RIGHT_FRONT, WsMotorControllers.SPARK_MAX_BRUSHED)),
+    RIGHT_REAR_DRIVE("Right Front Drive Motor", new WsSparkConfig(CANConstants.DRIVE_RIGHT_REAR, WsMotorControllers.SPARK_MAX_BRUSHED))
 
     // ---------------------------------
     // Solenoids
